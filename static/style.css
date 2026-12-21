@@ -1,0 +1,6 @@
+/* Served from S3 through CloudFront, not from the web servers. */
+body { font-family: system-ui, sans-serif; background: #f4f6f8; color: #232f3e; margin: 0; }
+main { max-width: 42rem; margin: 3rem auto; padding: 0 1.25rem; }
+h1 { font-size: 1.6rem; border-bottom: 3px solid #ed7100; padding-bottom: .4rem; }
+b { color: #8c4fff; }
+a { color: #147eba; }

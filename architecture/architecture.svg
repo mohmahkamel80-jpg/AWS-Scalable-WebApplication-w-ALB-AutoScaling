@@ -1,0 +1,227 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1780" height="1190" viewBox="0 0 1780 1190" font-family="Liberation Sans, Arial, Helvetica, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<defs>
+<marker id="a-main" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#232F3E"/></marker>
+<marker id="a-lan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6B7785"/></marker>
+<marker id="a-tun" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ED7100"/></marker>
+<marker id="a-alt" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8A94A0"/></marker>
+</defs>
+<rect width="1780" height="1190" fill="#ffffff"/>
+<text x="20" y="34" font-size="22" font-weight="bold" fill="#232F3E">Scalable Web Application: ALB, Auto Scaling, CloudFront and Multi-AZ RDS</text>
+<text x="20" y="56" font-size="13" fill="#687078">EC2 web tier in private subnets across two Availability Zones + WAF + Route 53 + Session Manager + CloudWatch and SNS</text>
+<rect x="150" y="215" width="260" height="455" rx="8" fill="#F7F9FA" stroke="#8C98A4" stroke-width="1.3" stroke-dasharray="7 5"/>
+<text x="162" y="237" font-size="13" font-weight="bold" fill="#545B64">Edge and static content</text>
+<rect x="450" y="100" width="1320" height="785" rx="6" fill="none" stroke="#232F3E" stroke-width="2"/>
+<text x="462" y="122" font-size="15" font-weight="bold" fill="#232F3E">AWS Cloud (one Region)</text>
+<rect x="640" y="215" width="860" height="645" rx="6" fill="#ffffff" stroke="#8C4FFF" stroke-width="2"/>
+<g transform="translate(648,220) scale(0.6)"><rect width="40" height="40" rx="5" fill="#8C4FFF"/><g fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M11 27h18a6 6 0 0 0 .8-11.9A8 8 0 0 0 14.4 14 6.5 6.5 0 0 0 11 27z"/><rect x="16.5" y="20" width="9" height="6.5" rx="1" fill="#fff" stroke="none"/><path d="M18.5 20v-2a2.5 2.5 0 0 1 5 0v2"/></g></g>
+<text x="680" y="237" font-size="13.5" font-weight="bold" fill="#232F3E">VPC  10.0.0.0/16</text>
+<rect x="660" y="275" width="820" height="170" rx="4" fill="#E9F3FA" stroke="#147EBA" stroke-width="1.3"/>
+<text x="670" y="292" font-size="11.5" fill="#147EBA">Public subnets  10.0.1.0/24 (AZ a)  10.0.2.0/24 (AZ b)</text>
+<rect x="660" y="465" width="820" height="200" rx="4" fill="#E9F3FA" stroke="#147EBA" stroke-width="1.3"/>
+<text x="770" y="482" font-size="11.5" fill="#147EBA">Private app subnets  10.0.11.0/24, 10.0.12.0/24</text>
+<rect x="672" y="520" width="796" height="135" rx="6" fill="#FFF8F1" stroke="#ED7100" stroke-width="1.5" stroke-dasharray="7 4"/>
+<g transform="translate(859,627) scale(0.5)"><rect width="40" height="40" rx="5" fill="#ED7100"/><g fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="22" width="10" height="10" rx="1.5"/><rect x="18" y="22" width="10" height="10" rx="1.5"/><rect x="12" y="8" width="10" height="10" rx="1.5"/><path d="M30 14h6M33 11l3 3-3 3"/></g></g>
+<text x="887" y="643" font-size="12" font-weight="bold" fill="#B85A00">Auto Scaling group  min 2, desired 2, max 6</text>
+<rect x="660" y="685" width="820" height="160" rx="4" fill="#E9F3FA" stroke="#147EBA" stroke-width="1.3"/>
+<text x="800" y="702" font-size="11.5" fill="#147EBA">Private data subnets  10.0.21.0/24, 10.0.22.0/24</text>
+<path d="M70,371 L70,150 L975,150" fill="none" stroke="#6B7785" stroke-width="1.8" marker-end="url(#a-lan)" stroke-linejoin="round"/>
+<path d="M130,400 L190,400" fill="none" stroke="#232F3E" stroke-width="2.5" marker-end="url(#a-main)" stroke-linejoin="round"/>
+<path d="M285,429 L285,541" fill="none" stroke="#232F3E" stroke-width="2.5" marker-end="url(#a-main)" stroke-linejoin="round"/>
+<path d="M70,429 L70,720 L500,720 L500,359" fill="none" stroke="#232F3E" stroke-width="2.5" marker-end="url(#a-main)" stroke-linejoin="round"/>
+<path d="M625,330 L955,330" fill="none" stroke="#232F3E" stroke-width="2.5" marker-end="url(#a-main)" stroke-linejoin="round"/>
+<path d="M1070,179 L1070,301" fill="none" stroke="#8A94A0" stroke-width="2.0" stroke-dasharray="8 5" marker-end="url(#a-alt)" stroke-linejoin="round"/>
+<path d="M1545,330 L1185,330" fill="none" stroke="#232F3E" stroke-width="2.5" marker-end="url(#a-main)" stroke-linejoin="round"/>
+<path d="M1070,359 L1070,505" fill="none" stroke="#232F3E" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M1070,505 L800,505 L800,561" fill="none" stroke="#232F3E" stroke-width="2.5" marker-end="url(#a-main)" stroke-linejoin="round"/>
+<path d="M1070,505 L1340,505 L1340,561" fill="none" stroke="#232F3E" stroke-width="2.5" marker-end="url(#a-main)" stroke-linejoin="round"/>
+<path d="M685,400 L580,400 L580,359" fill="none" stroke="#8A94A0" stroke-width="2.0" stroke-dasharray="8 5" marker-end="url(#a-alt)" stroke-linejoin="round"/>
+<path d="M720,561 L720,429" fill="none" stroke="#8A94A0" stroke-width="2.0" stroke-dasharray="8 5" marker-end="url(#a-alt)" stroke-linejoin="round"/>
+<path d="M1420,561 L1420,429" fill="none" stroke="#8A94A0" stroke-width="2.0" stroke-dasharray="8 5" marker-end="url(#a-alt)" stroke-linejoin="round"/>
+<path d="M780,619 L780,741" fill="none" stroke="#232F3E" stroke-width="2.5" marker-end="url(#a-main)" stroke-linejoin="round"/>
+<path d="M1360,619 L1360,741" fill="none" stroke="#8A94A0" stroke-width="2.0" stroke-dasharray="8 5" marker-end="url(#a-alt)" stroke-linejoin="round"/>
+<path d="M885,770 L1255,770" fill="none" stroke="#232F3E" stroke-width="2.5" marker-end="url(#a-main)" marker-start="url(#a-main)" stroke-linejoin="round"/>
+<path d="M550,771 L550,590 L685,590" fill="none" stroke="#8A94A0" stroke-width="2.0" stroke-dasharray="8 5" marker-end="url(#a-alt)" stroke-linejoin="round"/>
+<path d="M130,800 L465,800" fill="none" stroke="#6B7785" stroke-width="1.8" marker-end="url(#a-lan)" stroke-linejoin="round"/>
+<path d="M1545,560 L1470,560" fill="none" stroke="#6B7785" stroke-width="1.8" marker-end="url(#a-lan)" marker-start="url(#a-lan)" stroke-linejoin="round"/>
+<path d="M1640,589 L1640,671" fill="none" stroke="#232F3E" stroke-width="2.5" marker-end="url(#a-main)" stroke-linejoin="round"/>
+<text x="780" y="262" font-size="12" font-weight="bold" fill="#545B64" text-anchor="middle">Availability Zone a</text>
+<text x="1360" y="262" font-size="12" font-weight="bold" fill="#545B64" text-anchor="middle">Availability Zone b</text>
+<rect x="297.5" y="130" width="65.0" height="16" fill="#ffffff" fill-opacity="0.92"/>
+<text x="330" y="142" font-size="11" fill="#545B64" text-anchor="middle">DNS lookup</text>
+<rect x="294" y="478" width="76.4" height="16" fill="#ffffff" fill-opacity="0.92"/>
+<text x="297" y="490" font-size="11" fill="#545B64" text-anchor="start">origin (OAC)</text>
+<rect x="204.05" y="700" width="161.9" height="16" fill="#ffffff" fill-opacity="0.92"/>
+<text x="285" y="712" font-size="11" fill="#545B64" text-anchor="middle">HTTPS 443, dynamic requests</text>
+<rect x="1076" y="191" width="173.3" height="16" fill="#ffffff" fill-opacity="0.92"/>
+<text x="1079" y="203" font-size="11" fill="#545B64" text-anchor="start">alias A record + health check</text>
+<rect x="1341.05" y="310" width="47.9" height="16" fill="#ffffff" fill-opacity="0.92"/>
+<text x="1365" y="322" font-size="11" fill="#545B64" text-anchor="middle">web ACL</text>
+<rect x="1082" y="485" width="196.1" height="16" fill="#ffffff" fill-opacity="0.92"/>
+<text x="1085" y="497" font-size="11" fill="#545B64" text-anchor="start">forward to target group (HTTP 80)</text>
+<rect x="789" y="710" width="65.0" height="16" fill="#ffffff" fill-opacity="0.92"/>
+<text x="792" y="722" font-size="11" fill="#545B64" text-anchor="start">MySQL 3306</text>
+<rect x="1369" y="710" width="87.8" height="16" fill="#ffffff" fill-opacity="0.92"/>
+<text x="1372" y="722" font-size="11" fill="#545B64" text-anchor="start">after failover</text>
+<rect x="1000.45" y="750" width="139.1" height="16" fill="#ffffff" fill-opacity="0.92"/>
+<text x="1070" y="762" font-size="11" fill="#545B64" text-anchor="middle">synchronous replication</text>
+<rect x="270.35" y="780" width="59.300000000000004" height="16" fill="#ffffff" fill-opacity="0.92"/>
+<text x="300" y="792" font-size="11" fill="#545B64" text-anchor="middle">IAM + MFA</text>
+<rect x="1649" y="622" width="36.5" height="16" fill="#ffffff" fill-opacity="0.92"/>
+<text x="1652" y="634" font-size="11" fill="#545B64" text-anchor="start">alarm</text>
+<text x="1545" y="770" font-size="11" font-style="italic" fill="#687078">Alarms: ALB 5xx, unhealthy hosts,</text>
+<text x="1545" y="786" font-size="11" font-style="italic" fill="#687078">ASG CPU, RDS CPU and free storage.</text>
+<rect x="10.0" y="371.0" width="120" height="58" rx="7" fill="#ffffff" stroke="#9AA5B1" stroke-width="1.5"/>
+<g transform="translate(18.0,383) scale(0.85)"><rect width="40" height="40" rx="5" fill="#232F3E"/><g fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="20" cy="13" r="5.5"/><path d="M8 33c0-7 5-11 12-11s12 4 12 11z"/></g></g>
+<text x="59.0" y="397" font-size="12.5" font-weight="bold" fill="#232F3E">Users</text>
+<text x="59.0" y="413" font-size="10.5" fill="#687078">Internet</text>
+<rect x="10.0" y="771.0" width="120" height="58" rx="7" fill="#ffffff" stroke="#9AA5B1" stroke-width="1.5"/>
+<g transform="translate(18.0,783) scale(0.85)"><rect width="40" height="40" rx="5" fill="#232F3E"/><g fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="20" cy="13" r="5.5"/><path d="M8 33c0-7 5-11 12-11s12 4 12 11z"/></g></g>
+<text x="59.0" y="797" font-size="12.5" font-weight="bold" fill="#232F3E">Admin</text>
+<text x="59.0" y="813" font-size="10.5" fill="#687078">engineer</text>
+<rect x="955.0" y="121.0" width="230" height="58" rx="7" fill="#ffffff" stroke="#9AA5B1" stroke-width="1.5"/>
+<g transform="translate(963.0,133) scale(0.85)"><rect width="40" height="40" rx="5" fill="#8C4FFF"/><g fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="20" cy="20" r="12"/><path d="M8 20h24M20 8c-5 4-5 20 0 24M20 8c5 4 5 20 0 24"/></g></g>
+<text x="1004.0" y="147" font-size="12.5" font-weight="bold" fill="#232F3E">Route 53</text>
+<text x="1004.0" y="163" font-size="10.5" fill="#687078">alias to ALB, health checks</text>
+<rect x="190.0" y="371.0" width="190" height="58" rx="7" fill="#ffffff" stroke="#9AA5B1" stroke-width="1.5"/>
+<g transform="translate(198.0,383) scale(0.85)"><rect width="40" height="40" rx="5" fill="#8C4FFF"/><g fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="20" cy="20" r="11"/><circle cx="20" cy="20" r="4"/><path d="M20 4v5M20 31v5M4 20h5M31 20h5"/></g></g>
+<text x="239.0" y="397" font-size="12.5" font-weight="bold" fill="#232F3E">CloudFront</text>
+<text x="239.0" y="413" font-size="10.5" fill="#687078">cache static assets</text>
+<rect x="190.0" y="541.0" width="190" height="58" rx="7" fill="#ffffff" stroke="#9AA5B1" stroke-width="1.5"/>
+<g transform="translate(198.0,553) scale(0.85)"><rect width="40" height="40" rx="5" fill="#7AA116"/><g fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M9 13c0-2 5-3.5 11-3.5s11 1.5 11 3.5-5 3.5-11 3.5S9 15 9 13z"/><path d="M9 13l3 19c.3 1.4 4 2.5 8 2.5s7.7-1.1 8-2.5l3-19"/></g></g>
+<text x="239.0" y="567" font-size="12.5" font-weight="bold" fill="#232F3E">S3 bucket</text>
+<text x="239.0" y="583" font-size="10.5" fill="#687078">static assets (OAC)</text>
+<rect x="455.0" y="301.0" width="170" height="58" rx="7" fill="#ffffff" stroke="#9AA5B1" stroke-width="1.5"/>
+<g transform="translate(463.0,313) scale(0.85)"><rect width="40" height="40" rx="5" fill="#8C4FFF"/><g fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M8 33V17a12 12 0 0 1 24 0v16M14 33V18a6 6 0 0 1 12 0v15"/></g></g>
+<text x="504.0" y="327" font-size="12.5" font-weight="bold" fill="#232F3E">Internet gateway</text>
+<text x="504.0" y="343" font-size="10.5" fill="#687078">VPC entry point</text>
+<rect x="955.0" y="301.0" width="230" height="58" rx="7" fill="#ffffff" stroke="#9AA5B1" stroke-width="1.5"/>
+<g transform="translate(963.0,313) scale(0.85)"><rect width="40" height="40" rx="5" fill="#8C4FFF"/><g fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="14" y="6" width="12" height="8" rx="1.5"/><path d="M20 14v6M10 20h20M10 20v6M20 20v6M30 20v6"/><rect x="5" y="26" width="10" height="8" rx="1"/><rect x="15" y="26" width="10" height="8" rx="1"/><rect x="25" y="26" width="10" height="8" rx="1"/></g></g>
+<text x="1004.0" y="327" font-size="12.5" font-weight="bold" fill="#232F3E">Application LB</text>
+<text x="1004.0" y="343" font-size="10.5" fill="#687078">HTTPS 443, listener rules</text>
+<rect x="1545.0" y="301.0" width="190" height="58" rx="7" fill="#ffffff" stroke="#9AA5B1" stroke-width="1.5"/>
+<g transform="translate(1553.0,313) scale(0.85)"><rect width="40" height="40" rx="5" fill="#DD344C"/><g fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6l11 4v9c0 7-5 12-11 15C14 31 9 26 9 19v-9z"/><path d="M15 20l4 4 7-8"/></g></g>
+<text x="1594.0" y="327" font-size="12.5" font-weight="bold" fill="#232F3E">AWS WAF</text>
+<text x="1594.0" y="343" font-size="10.5" fill="#687078">OWASP Top 10 rules</text>
+<rect x="685.0" y="371.0" width="190" height="58" rx="7" fill="#ffffff" stroke="#9AA5B1" stroke-width="1.5"/>
+<g transform="translate(693.0,383) scale(0.85)"><rect width="40" height="40" rx="5" fill="#8C4FFF"/><g fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="14" width="24" height="18" rx="2"/><path d="M20 28V18M15.5 22.5L20 18l4.5 4.5"/><path d="M14 14V9h12v5"/></g></g>
+<text x="734.0" y="397" font-size="12.5" font-weight="bold" fill="#232F3E">NAT gateway</text>
+<text x="734.0" y="413" font-size="10.5" fill="#687078">10.0.1.0/24, Elastic IP</text>
+<rect x="1265.0" y="371.0" width="190" height="58" rx="7" fill="#ffffff" stroke="#9AA5B1" stroke-width="1.5"/>
+<g transform="translate(1273.0,383) scale(0.85)"><rect width="40" height="40" rx="5" fill="#8C4FFF"/><g fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="14" width="24" height="18" rx="2"/><path d="M20 28V18M15.5 22.5L20 18l4.5 4.5"/><path d="M14 14V9h12v5"/></g></g>
+<text x="1314.0" y="397" font-size="12.5" font-weight="bold" fill="#232F3E">NAT gateway</text>
+<text x="1314.0" y="413" font-size="10.5" fill="#687078">10.0.2.0/24, Elastic IP</text>
+<rect x="685.0" y="561.0" width="190" height="58" rx="7" fill="#ffffff" stroke="#9AA5B1" stroke-width="1.5"/>
+<g transform="translate(693.0,573) scale(0.85)"><rect width="40" height="40" rx="5" fill="#ED7100"/><g fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="12" y="12" width="16" height="16" rx="2"/><rect x="16.5" y="16.5" width="7" height="7" rx="1"/><path d="M16 12V7M20 12V7M24 12V7M16 33v-5M20 33v-5M24 33v-5M12 16H7M12 20H7M12 24H7M33 16h-5M33 20h-5M33 24h-5"/></g></g>
+<text x="734.0" y="587" font-size="12.5" font-weight="bold" fill="#232F3E">EC2 web server</text>
+<text x="734.0" y="603" font-size="10.5" fill="#687078">10.0.11.0/24, AZ a</text>
+<rect x="955.0" y="553.0" width="230" height="74" rx="7" fill="#ffffff" stroke="#9AA5B1" stroke-width="1.5"/>
+<g transform="translate(963.0,573) scale(0.85)"><rect width="40" height="40" rx="5" fill="#ED7100"/><g fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="22" width="10" height="10" rx="1.5"/><rect x="18" y="22" width="10" height="10" rx="1.5"/><rect x="12" y="8" width="10" height="10" rx="1.5"/><path d="M30 14h6M33 11l3 3-3 3"/></g></g>
+<text x="1004.0" y="575" font-size="12.5" font-weight="bold" fill="#232F3E">Scaling policies</text>
+<text x="1004.0" y="591" font-size="10.5" fill="#687078">target tracking: CPU 50%</text>
+<text x="1004.0" y="604" font-size="10.5" fill="#687078">step scaling on CPU spikes</text>
+<rect x="1265.0" y="561.0" width="190" height="58" rx="7" fill="#ffffff" stroke="#9AA5B1" stroke-width="1.5"/>
+<g transform="translate(1273.0,573) scale(0.85)"><rect width="40" height="40" rx="5" fill="#ED7100"/><g fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="12" y="12" width="16" height="16" rx="2"/><rect x="16.5" y="16.5" width="7" height="7" rx="1"/><path d="M16 12V7M20 12V7M24 12V7M16 33v-5M20 33v-5M24 33v-5M12 16H7M12 20H7M12 24H7M33 16h-5M33 20h-5M33 24h-5"/></g></g>
+<text x="1314.0" y="587" font-size="12.5" font-weight="bold" fill="#232F3E">EC2 web server</text>
+<text x="1314.0" y="603" font-size="10.5" fill="#687078">10.0.12.0/24, AZ b</text>
+<rect x="675.0" y="741.0" width="210" height="58" rx="7" fill="#ffffff" stroke="#9AA5B1" stroke-width="1.5"/>
+<g transform="translate(683.0,753) scale(0.85)"><rect width="40" height="40" rx="5" fill="#C925D1"/><g fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="20" cy="11" rx="10" ry="4"/><path d="M10 11v18c0 2.2 4.5 4 10 4s10-1.8 10-4V11M10 20c0 2.2 4.5 4 10 4s10-1.8 10-4"/></g></g>
+<text x="724.0" y="767" font-size="12.5" font-weight="bold" fill="#232F3E">RDS primary</text>
+<text x="724.0" y="783" font-size="10.5" fill="#687078">MySQL, 10.0.21.0/24, AZ a</text>
+<rect x="1255.0" y="741.0" width="210" height="58" rx="7" fill="#ffffff" stroke="#9AA5B1" stroke-width="1.5"/>
+<g transform="translate(1263.0,753) scale(0.85)"><rect width="40" height="40" rx="5" fill="#C925D1"/><g fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="20" cy="11" rx="10" ry="4"/><path d="M10 11v18c0 2.2 4.5 4 10 4s10-1.8 10-4V11M10 20c0 2.2 4.5 4 10 4s10-1.8 10-4"/></g></g>
+<text x="1304.0" y="767" font-size="12.5" font-weight="bold" fill="#232F3E">RDS standby</text>
+<text x="1304.0" y="783" font-size="10.5" fill="#687078">sync copy, 10.0.22.0/24, AZ b</text>
+<rect x="1545.0" y="531.0" width="190" height="58" rx="7" fill="#ffffff" stroke="#9AA5B1" stroke-width="1.5"/>
+<g transform="translate(1553.0,543) scale(0.85)"><rect width="40" height="40" rx="5" fill="#E7157B"/><g fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="20" cy="20" r="12"/><path d="M12 25l5-6 4 3 7-9"/></g></g>
+<text x="1594.0" y="557" font-size="12.5" font-weight="bold" fill="#232F3E">CloudWatch</text>
+<text x="1594.0" y="573" font-size="10.5" fill="#687078">dashboard, alarms, logs</text>
+<rect x="1545.0" y="671.0" width="190" height="58" rx="7" fill="#ffffff" stroke="#9AA5B1" stroke-width="1.5"/>
+<g transform="translate(1553.0,683) scale(0.85)"><rect width="40" height="40" rx="5" fill="#E7157B"/><g fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M10 28h20l-3-4v-7a7 7 0 0 0-14 0v7z"/><path d="M17 31a3 3 0 0 0 6 0"/></g></g>
+<text x="1594.0" y="697" font-size="12.5" font-weight="bold" fill="#232F3E">SNS topic</text>
+<text x="1594.0" y="713" font-size="10.5" fill="#687078">e-mail notifications</text>
+<rect x="465.0" y="771.0" width="170" height="58" rx="7" fill="#ffffff" stroke="#9AA5B1" stroke-width="1.5"/>
+<g transform="translate(473.0,783) scale(0.85)"><rect width="40" height="40" rx="5" fill="#E7157B"/><g fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="9" width="28" height="22" rx="2.5"/><path d="M12 17l5 4-5 4M20 26h8"/></g></g>
+<text x="514.0" y="797" font-size="12.5" font-weight="bold" fill="#232F3E">Session Manager</text>
+<text x="514.0" y="813" font-size="10.5" fill="#687078">Systems Manager</text>
+<circle cx="200" cy="150" r="11" fill="#232F3E" stroke="#ffffff" stroke-width="2"/>
+<text x="200" y="154" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">1</text>
+<circle cx="160" cy="400" r="11" fill="#232F3E" stroke="#ffffff" stroke-width="2"/>
+<text x="160" y="404" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">2</text>
+<circle cx="790" cy="330" r="11" fill="#232F3E" stroke="#ffffff" stroke-width="2"/>
+<text x="790" y="334" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">3</text>
+<circle cx="930" cy="505" r="11" fill="#232F3E" stroke="#ffffff" stroke-width="2"/>
+<text x="930" y="509" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">4</text>
+<circle cx="780" cy="690" r="11" fill="#232F3E" stroke="#ffffff" stroke-width="2"/>
+<text x="780" y="694" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">5</text>
+<circle cx="620" cy="400" r="11" fill="#232F3E" stroke="#ffffff" stroke-width="2"/>
+<text x="620" y="404" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">6</text>
+<circle cx="550" cy="690" r="11" fill="#232F3E" stroke="#ffffff" stroke-width="2"/>
+<text x="550" y="694" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">7</text>
+<circle cx="1522" cy="560" r="11" fill="#232F3E" stroke="#ffffff" stroke-width="2"/>
+<text x="1522" y="564" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">8</text>
+<rect x="20" y="910" width="600" height="250" rx="8" fill="#ffffff" stroke="#9AA5B1"/>
+<text x="32" y="932" font-size="13" font-weight="bold" fill="#232F3E">Traffic flow</text>
+<circle cx="40" cy="951" r="8.5" fill="#232F3E"/>
+<text x="40" y="955" font-size="9.5" font-weight="bold" fill="#ffffff" text-anchor="middle">1</text>
+<text x="58" y="955" font-size="11.5" fill="#232F3E">Users resolve app.* (alias to ALB) and assets.* (CloudFront)</text>
+<circle cx="40" cy="972" r="8.5" fill="#232F3E"/>
+<text x="40" y="976" font-size="9.5" font-weight="bold" fill="#ffffff" text-anchor="middle">2</text>
+<text x="58" y="976" font-size="11.5" fill="#232F3E">Static assets: CloudFront cache, private S3 origin (OAC)</text>
+<circle cx="40" cy="993" r="8.5" fill="#232F3E"/>
+<text x="40" y="997" font-size="9.5" font-weight="bold" fill="#ffffff" text-anchor="middle">3</text>
+<text x="58" y="997" font-size="11.5" fill="#232F3E">Dynamic requests: internet gateway, then ALB behind WAF</text>
+<circle cx="40" cy="1014" r="8.5" fill="#232F3E"/>
+<text x="40" y="1018" font-size="9.5" font-weight="bold" fill="#ffffff" text-anchor="middle">4</text>
+<text x="58" y="1018" font-size="11.5" fill="#232F3E">ALB forwards to the target group in the private subnets</text>
+<circle cx="40" cy="1035" r="8.5" fill="#232F3E"/>
+<text x="40" y="1039" font-size="9.5" font-weight="bold" fill="#ffffff" text-anchor="middle">5</text>
+<text x="58" y="1039" font-size="11.5" fill="#232F3E">Web servers read and write RDS MySQL (Multi-AZ)</text>
+<circle cx="40" cy="1056" r="8.5" fill="#232F3E"/>
+<text x="40" y="1060" font-size="9.5" font-weight="bold" fill="#ffffff" text-anchor="middle">6</text>
+<text x="58" y="1060" font-size="11.5" fill="#232F3E">Private servers reach the internet via the NAT gateway</text>
+<circle cx="40" cy="1077" r="8.5" fill="#232F3E"/>
+<text x="40" y="1081" font-size="9.5" font-weight="bold" fill="#ffffff" text-anchor="middle">7</text>
+<text x="58" y="1081" font-size="11.5" fill="#232F3E">Admins use Session Manager, no bastion or SSH</text>
+<circle cx="40" cy="1098" r="8.5" fill="#232F3E"/>
+<text x="40" y="1102" font-size="9.5" font-weight="bold" fill="#ffffff" text-anchor="middle">8</text>
+<text x="58" y="1102" font-size="11.5" fill="#232F3E">CloudWatch alarms scale the ASG and notify through SNS</text>
+<line x1="32" y1="1142" x2="64" y2="1142" stroke="#232F3E" stroke-width="2.5"/>
+<text x="72" y="1146" font-size="11" fill="#545B64">request path</text>
+<line x1="170" y1="1142" x2="202" y2="1142" stroke="#8A94A0" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="210" y="1146" font-size="11" fill="#545B64">egress, admin access, failover</text>
+<rect x="640" y="910" width="560" height="250" rx="8" fill="#ffffff" stroke="#9AA5B1"/>
+<text x="652" y="932" font-size="13" font-weight="bold" fill="#232F3E">Security layers</text>
+<text x="656" y="961" font-size="12" fill="#545B64">WAF on the ALB</text>
+<text x="840" y="961" font-size="12" font-weight="bold" fill="#232F3E">AWS managed rules (OWASP Top 10)</text>
+<rect x="648" y="971" width="544" height="24" fill="#F3F5F7"/>
+<text x="656" y="988" font-size="12" fill="#545B64">NACL, public subnets</text>
+<text x="840" y="988" font-size="12" font-weight="bold" fill="#232F3E">80/443 in, ephemeral ports out</text>
+<text x="656" y="1015" font-size="12" fill="#545B64">NACL, private subnets</text>
+<text x="840" y="1015" font-size="12" font-weight="bold" fill="#232F3E">traffic from the VPC only</text>
+<rect x="648" y="1025" width="544" height="24" fill="#F3F5F7"/>
+<text x="656" y="1042" font-size="12" fill="#545B64">ALB security group</text>
+<text x="840" y="1042" font-size="12" font-weight="bold" fill="#232F3E">80/443 from the internet</text>
+<text x="656" y="1069" font-size="12" fill="#545B64">Web security group</text>
+<text x="840" y="1069" font-size="12" font-weight="bold" fill="#232F3E">80 from the ALB group only</text>
+<rect x="648" y="1079" width="544" height="24" fill="#F3F5F7"/>
+<text x="656" y="1096" font-size="12" fill="#545B64">DB security group</text>
+<text x="840" y="1096" font-size="12" font-weight="bold" fill="#232F3E">3306 from the web group only</text>
+<text x="656" y="1123" font-size="12" fill="#545B64">Instance access</text>
+<text x="840" y="1123" font-size="12" font-weight="bold" fill="#232F3E">Session Manager, no inbound SSH</text>
+<rect x="1220" y="910" width="540" height="250" rx="8" fill="#ffffff" stroke="#9AA5B1"/>
+<text x="1232" y="932" font-size="13" font-weight="bold" fill="#232F3E">Scale and recover</text>
+<circle cx="1240" cy="958" r="2.6" fill="#ED7100"/>
+<text x="1252" y="962" font-size="12" fill="#232F3E">Target tracking: keep average CPU near 50%</text>
+<circle cx="1240" cy="985" r="2.6" fill="#ED7100"/>
+<text x="1252" y="989" font-size="12" fill="#232F3E">Step scaling: more instances while CPU stays above 70%</text>
+<circle cx="1240" cy="1012" r="2.6" fill="#ED7100"/>
+<text x="1252" y="1016" font-size="12" fill="#232F3E">ALB health check on /health, unhealthy hosts replaced</text>
+<circle cx="1240" cy="1039" r="2.6" fill="#ED7100"/>
+<text x="1252" y="1043" font-size="12" fill="#232F3E">Instances spread over two AZs (min 2, max 6)</text>
+<circle cx="1240" cy="1066" r="2.6" fill="#ED7100"/>
+<text x="1252" y="1070" font-size="12" fill="#232F3E">RDS Multi-AZ: automatic failover to the standby</text>
+<circle cx="1240" cy="1093" r="2.6" fill="#ED7100"/>
+<text x="1252" y="1097" font-size="12" fill="#232F3E">Route 53 health check on the ALB endpoint</text>
+<circle cx="1240" cy="1120" r="2.6" fill="#ED7100"/>
+<text x="1252" y="1124" font-size="12" fill="#232F3E">CloudWatch dashboard, alarms to SNS e-mail</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo0MzUxOGQ5NC1iOWZkLTRkNjYtODM1Zi1kYjgyN2NiMDAzNDUAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaKf8C/coAQGzETW+ax6DCnwAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDowYTQ5NTE0MS1jNWZkLTQ1MDItYTQzNC1hNDJhNmJhOTZiMzFscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo+lZbr2axuDpNNSf+ZypF8gAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggVwv8lTiJW3wXpI8R9dm+hGbEJg9iOQABSUS5TxIUYBekZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaJO37KFuv/YK1IJCkDsjgAAAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIAKza/hQWLLHudP/lPmMMs8ZZwSlJiXb17pmJFpHWFteZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GWp9Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjQzNTE4ZDk0LWI5ZmQtNGQ2Ni04MzVmLWRiODI3Y2IwMDM0NS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjU4ZTEyZDExLTE1ODctNDBjMi1iZDc1LTUzYmRlMTc0YzUzM3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBXC/yVOIlbfBekjxH12b6EZsQmD2I5AAFJRLlPEhRgF6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg7p8wbXnmHlgt5L0BM+eovBYCR1jsrjcaSn494AJAJI6iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggAg8ZQkzjeJGgtA7JiWvAzzmPZtL7LyU9hMVsu22uvcN0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQNyxLxTt3Lyq7zbMVcGxPu+8hb0X9uWen85FbuvymN30rvlNlrvi8TBzzDy09yfeYgwFE7bBU3rRaHLKSOBIOnM=</c2pa:manifest></metadata></svg>
